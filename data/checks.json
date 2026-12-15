@@ -866,5 +866,12 @@
     "version": "12.51.0-prod.01",
     "play_updated_at": 1796955702,
     "source": "https://play.google.com/store/apps/details?id=com.twitter.android"
+  },
+  {
+    "checked_at": "2026-12-15T21:42:04Z",
+    "package": "com.twitter.android",
+    "version": "12.51.0-prod.01",
+    "play_updated_at": 1797305782,
+    "source": "https://play.google.com/store/apps/details?id=com.twitter.android"
   }
 ]
